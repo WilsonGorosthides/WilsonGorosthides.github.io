@@ -1,0 +1,242 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R /Annots [7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R] >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 10730 >>
+stream
+0.059 0.090 0.165 rg
+BT /F2 16.00 Tf 1 0 0 1 34.00 805.89 Tm (WILSON DA SILVA GOROSTHIDES NETO) Tj ET
+0.118 0.227 0.373 rg
+BT /F2 8.65 Tf 1 0 0 1 34.00 789.89 Tm (Desenvolvedor Java J\372nior | Spring Boot \267 PostgreSQL \267 Spring Security | APIs REST, QA e Testes Automatizados | UFMS) Tj ET
+0.294 0.333 0.388 rg
+BT /F1 8.60 Tf 1 0 0 1 34.00 776.39 Tm (Campo Grande/MS) Tj ET
+0.612 0.639 0.686 rg
+BT /F1 8.60 Tf 1 0 0 1 108.08 776.39 Tm (  |  ) Tj ET
+0.118 0.227 0.373 rg
+BT /F1 8.60 Tf 1 0 0 1 119.88 776.39 Tm (netogoro77@gmail.com) Tj ET
+0.118 0.227 0.373 rg
+BT /F1 8.60 Tf 1 0 0 1 34.00 764.89 Tm (linkedin.com/in/wilson-gorosthides-neto) Tj ET
+0.612 0.639 0.686 rg
+BT /F1 8.60 Tf 1 0 0 1 184.07 764.89 Tm (  |  ) Tj ET
+0.118 0.227 0.373 rg
+BT /F1 8.60 Tf 1 0 0 1 195.87 764.89 Tm (github.com/WilsonGorosthides) Tj ET
+0.118 0.227 0.373 RG
+1.40 w 34.00 757.39 m 561.28 757.39 l S
+0.118 0.227 0.373 rg
+BT /F2 9.80 Tf 1 0 0 1 34.00 739.89 Tm (RESUMO) Tj ET
+0.796 0.835 0.882 RG
+0.85 w 34.00 736.69 m 561.28 736.69 l S
+0.122 0.161 0.216 rg
+BT /F1 9.10 Tf 1 0 0 1 34.00 724.89 Tm (Bacharel em Engenharia de Software pela UFMS \(1\272 lugar da turma\), focado em backend Java, Spring Boot e PostgreSQL) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.10 Tf 1 0 0 1 34.00 712.29 Tm (testados em banco real. Pr\341tica em requisitos, QA, revis\343o de c\363digo e CI/CD no NES/UFMS e 3 anos em suporte de TI;) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.10 Tf 1 0 0 1 34.00 699.69 Tm (estudando seguran\347a de aplica\347\365es \(JWT, BCrypt e prote\347\343o contra IDOR testada\).) Tj ET
+0.118 0.227 0.373 rg
+BT /F2 9.80 Tf 1 0 0 1 34.00 678.59 Tm (PROJETOS) Tj ET
+0.796 0.835 0.882 RG
+0.85 w 34.00 675.39 m 561.28 675.39 l S
+0.059 0.090 0.165 rg
+BT /F2 9.30 Tf 1 0 0 1 34.00 663.59 Tm (cripto-api \227 API REST de Monitoramento e Alertas de Criptomoedas) Tj ET
+0.450 0.500 0.560 rg
+BT /F1 8.70 Tf 1 0 0 1 337.34 663.59 Tm ( \267 ) Tj ET
+0.118 0.227 0.373 rg
+BT /F1 8.50 Tf 1 0 0 1 344.59 663.59 Tm (github.com/WilsonGorosthides/cripto-api) Tj ET
+0.294 0.333 0.388 rg
+BT /F2 8.60 Tf 1 0 0 1 542.15 663.59 Tm (2026) Tj ET
+0.118 0.227 0.373 rg
+BT /F2 9.10 Tf 1 0 0 1 36.00 650.59 Tm (\225) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.10 Tf 1 0 0 1 44.50 650.59 Tm (API REST em Java 17, Spring Boot 4, Spring Data JPA, PostgreSQL e Flyway, estruturada nas camadas Controller, Service e) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.10 Tf 1 0 0 1 44.50 638.19 Tm (Repository com DTOs e BigDecimal para valores monet\341rios.) Tj ET
+0.118 0.227 0.373 rg
+BT /F2 9.10 Tf 1 0 0 1 36.00 623.99 Tm (\225) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.10 Tf 1 0 0 1 44.50 623.99 Tm (Leitura p\372blica com hist\363rico paginado e escrita autenticada com Spring Security e JWT \(expira\347\343o de 1 hora, segredo) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.10 Tf 1 0 0 1 44.50 611.59 Tm (exclusivo por vari\341vel de ambiente e senhas com BCrypt\); job agendado a cada 5 minutos para alertas de pre\347o por usu\341rio.) Tj ET
+0.118 0.227 0.373 rg
+BT /F2 9.10 Tf 1 0 0 1 36.00 597.39 Tm (\225) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.10 Tf 1 0 0 1 44.50 597.39 Tm (Prote\347\343o contra IDOR validada em teste automatizado \(consulta a alerta de outro usu\341rio retorna 404\), valida\347\343o de entrada e) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.10 Tf 1 0 0 1 44.50 584.99 Tm (respostas de erro no padr\343o Problem Details \(RFC 9457\).) Tj ET
+0.118 0.227 0.373 rg
+BT /F2 9.10 Tf 1 0 0 1 36.00 570.79 Tm (\225) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.10 Tf 1 0 0 1 44.50 570.79 Tm (45 testes automatizados com JUnit 5 e Testcontainers em PostgreSQL real, Dockerfile multi-stage, Docker Compose, GitHub) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.10 Tf 1 0 0 1 44.50 558.39 Tm (Actions publicando imagem no GHCR e 15 ADRs documentando as decis\365es arquiteturais.) Tj ET
+0.059 0.090 0.165 rg
+BT /F2 9.30 Tf 1 0 0 1 34.00 540.69 Tm (SGC MS Clean \227 Aplicativo de Gest\343o \(Flutter + Supabase\)) Tj ET
+0.450 0.500 0.560 rg
+BT /F1 8.70 Tf 1 0 0 1 297.31 540.69 Tm ( \267 ) Tj ET
+0.118 0.227 0.373 rg
+BT /F1 8.50 Tf 1 0 0 1 304.57 540.69 Tm (github.com/WilsonGorosthides/sgc_msclean) Tj ET
+0.294 0.333 0.388 rg
+BT /F2 8.60 Tf 1 0 0 1 542.15 540.69 Tm (2026) Tj ET
+0.118 0.227 0.373 rg
+BT /F2 9.10 Tf 1 0 0 1 36.00 527.69 Tm (\225) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.10 Tf 1 0 0 1 44.50 527.69 Tm (Aplicativo em Flutter com Supabase \(PostgreSQL, realtime e RLS\) desenvolvido para a gest\343o da MS Clean \(higieniza\347\343o de) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.10 Tf 1 0 0 1 44.50 515.29 Tm (estofados e tapetes\), neg\363cio familiar, em uso di\341rio desde novembro de 2026.) Tj ET
+0.118 0.227 0.373 rg
+BT /F2 9.10 Tf 1 0 0 1 36.00 501.09 Tm (\225) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.10 Tf 1 0 0 1 44.50 501.09 Tm (Agenda por data e per\355odo, cadastro de clientes com integra\347\343o ao Google Maps, c\341lculo autom\341tico de pre\347os, controle) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.10 Tf 1 0 0 1 44.50 488.69 Tm (independente de status Feito/Pago, hist\363rico por cliente, opera\347\343o offline-first com sincroniza\347\343o, notifica\347\365es locais e CI no) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.10 Tf 1 0 0 1 44.50 476.29 Tm (GitHub Actions.) Tj ET
+0.059 0.090 0.165 rg
+BT /F2 9.30 Tf 1 0 0 1 34.00 458.59 Tm (cripto-pipeline \227 Pipeline ETL de Criptomoedas) Tj ET
+0.450 0.500 0.560 rg
+BT /F1 8.70 Tf 1 0 0 1 246.91 458.59 Tm ( \267 ) Tj ET
+0.118 0.227 0.373 rg
+BT /F1 8.50 Tf 1 0 0 1 254.17 458.59 Tm (github.com/WilsonGorosthides/cripto-pipeline) Tj ET
+0.294 0.333 0.388 rg
+BT /F2 8.60 Tf 1 0 0 1 542.15 458.59 Tm (2026) Tj ET
+0.118 0.227 0.373 rg
+BT /F2 9.10 Tf 1 0 0 1 36.00 445.59 Tm (\225) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.10 Tf 1 0 0 1 44.50 445.59 Tm (Pipeline ETL em Python consumindo a API da CoinGecko com pandas e PostgreSQL, utilizando retry com backoff, hist\363rico) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.10 Tf 1 0 0 1 44.50 433.19 Tm (append-only e painel em Power BI \(113 coletas realizadas em 24 dias; ciclo de coleta encerrado\).) Tj ET
+0.118 0.227 0.373 rg
+BT /F2 9.80 Tf 1 0 0 1 34.00 410.49 Tm (EXPERI\312NCIA) Tj ET
+0.796 0.835 0.882 RG
+0.85 w 34.00 407.29 m 561.28 407.29 l S
+0.059 0.090 0.165 rg
+BT /F2 9.30 Tf 1 0 0 1 34.00 395.49 Tm (N\372cleo de Engenharia de Software \(NES/UFMS\) \227 Desenvolvimento, QA e Gest\343o de Projeto) Tj ET
+0.294 0.333 0.388 rg
+BT /F2 8.60 Tf 1 0 0 1 452.29 395.49 Tm (mar/2026 \226 jun/2026 \(240h\)) Tj ET
+0.118 0.227 0.373 rg
+BT /F2 9.10 Tf 1 0 0 1 36.00 382.49 Tm (\225) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.10 Tf 1 0 0 1 44.50 382.49 Tm (Desenvolvimento de aplicativo Flutter \(RCP Extra-Hospitalar\): resolu\347\343o de conflitos de merge em c\363digo e em CI/CD, corre\347\343o) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.10 Tf 1 0 0 1 44.50 370.09 Tm (de testes de integra\347\343o inst\341veis, abertura e revis\343o de pull requests, planejamento e execu\347\343o de testes, gest\343o de backlog,) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.10 Tf 1 0 0 1 44.50 357.69 Tm (prazos e comunica\347\343o com a \341rea demandante.) Tj ET
+0.059 0.090 0.165 rg
+BT /F2 9.30 Tf 1 0 0 1 34.00 340.49 Tm (N\372cleo de Engenharia de Software \(NES/UFMS\) \227 Engenharia de Requisitos e QA) Tj ET
+0.294 0.333 0.388 rg
+BT /F2 8.60 Tf 1 0 0 1 451.34 340.49 Tm (ago/2025 \226 dez/2025 \(272h\)) Tj ET
+0.118 0.227 0.373 rg
+BT /F2 9.10 Tf 1 0 0 1 36.00 327.49 Tm (\225) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.10 Tf 1 0 0 1 44.50 327.49 Tm (Levantamento e documenta\347\343o de requisitos junto aos usu\341rios, elabora\347\343o e execu\347\343o de casos de teste, registro de defeitos) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.10 Tf 1 0 0 1 44.50 315.09 Tm (e verifica\347\343o das corre\347\365es.) Tj ET
+0.059 0.090 0.165 rg
+BT /F2 9.30 Tf 1 0 0 1 34.00 297.89 Tm (Magile Inform\341tica \227 Suporte T\351cnico de TI) Tj ET
+0.294 0.333 0.388 rg
+BT /F2 8.60 Tf 1 0 0 1 480.01 297.89 Tm (dez/2020 \226 dez/2023) Tj ET
+0.118 0.227 0.373 rg
+BT /F2 9.10 Tf 1 0 0 1 36.00 284.89 Tm (\225) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.10 Tf 1 0 0 1 44.50 284.89 Tm (Diagn\363stico e resolu\347\343o de incidentes em sistemas, redes, e-mail e servidores.) Tj ET
+0.118 0.227 0.373 rg
+BT /F2 9.80 Tf 1 0 0 1 34.00 262.19 Tm (FORMA\307\303O) Tj ET
+0.796 0.835 0.882 RG
+0.85 w 34.00 258.99 m 561.28 258.99 l S
+0.059 0.090 0.165 rg
+BT /F2 9.30 Tf 1 0 0 1 34.00 247.19 Tm (Bacharelado em Engenharia de Software \227 Universidade Federal de Mato Grosso do Sul \(UFMS\)) Tj ET
+0.294 0.333 0.388 rg
+BT /F2 8.60 Tf 1 0 0 1 495.78 247.19 Tm (2018 \226 ago/2026) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.10 Tf 1 0 0 1 34.00 234.19 Tm (Cola\347\343o de grau em 18/08/2026 \267 ) Tj ET
+0.059 0.090 0.165 rg
+BT /F2 9.10 Tf 1 0 0 1 171.59 234.19 Tm (1\272 lugar da turma) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.10 Tf 1 0 0 1 245.71 234.19 Tm ( \(Men\347\343o Honrosa \227 UFMS, Resolu\347\343o n\272 530/2026\).) Tj ET
+0.118 0.227 0.373 rg
+BT /F2 9.80 Tf 1 0 0 1 34.00 213.29 Tm (CONHECIMENTOS) Tj ET
+0.796 0.835 0.882 RG
+0.85 w 34.00 210.09 m 561.28 210.09 l S
+0.059 0.090 0.165 rg
+BT /F2 9.00 Tf 1 0 0 1 34.00 198.29 Tm (Backend & Seguran\347a \(em estudo\): ) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.00 Tf 1 0 0 1 188.03 198.29 Tm (Java 17, Spring Boot 4, Spring Data JPA, Spring Security, API REST, JWT, BCrypt, Problem) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.00 Tf 1 0 0 1 34.00 186.09 Tm (Details \(RFC 9457\), prote\347\343o contra IDOR, gest\343o de segredos por vari\341vel de ambiente.) Tj ET
+0.059 0.090 0.165 rg
+BT /F2 9.00 Tf 1 0 0 1 34.00 171.69 Tm (Testes & Qualidade: ) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.00 Tf 1 0 0 1 123.03 171.69 Tm (JUnit 5, Testcontainers, planejamento e execu\347\343o de testes, casos de teste, revis\343o de pull requests, registro) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.00 Tf 1 0 0 1 34.00 159.49 Tm (e verifica\347\343o de defeitos.) Tj ET
+0.059 0.090 0.165 rg
+BT /F2 9.00 Tf 1 0 0 1 34.00 145.09 Tm (Banco de Dados, Infra & Dados: ) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.00 Tf 1 0 0 1 173.53 145.09 Tm (PostgreSQL, SQL, Flyway, Docker, Docker Compose, GitHub Actions, Git em time, CI/CD,) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.00 Tf 1 0 0 1 34.00 132.89 Tm (Python, pandas, Power BI.) Tj ET
+0.059 0.090 0.165 rg
+BT /F2 9.00 Tf 1 0 0 1 34.00 118.49 Tm (Mobile & Engenharia: ) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.00 Tf 1 0 0 1 128.52 118.49 Tm (Flutter, Supabase, Scrum, Engenharia de Requisitos, documenta\347\343o arquitetural \(ADRs\).) Tj ET
+0.118 0.227 0.373 rg
+BT /F2 9.80 Tf 1 0 0 1 34.00 95.59 Tm (IDIOMAS) Tj ET
+0.796 0.835 0.882 RG
+0.85 w 34.00 92.39 m 561.28 92.39 l S
+0.059 0.090 0.165 rg
+BT /F2 9.10 Tf 1 0 0 1 34.00 80.59 Tm (Ingl\352s: ) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.10 Tf 1 0 0 1 65.86 80.59 Tm (Elementar \(curso em andamento na inFlux\).) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Annot /Subtype /Link /Border [0 0 0] /Rect [119.88 774.39 211.30 785.99] /A << /Type /Action /S /URI /URI (mailto:netogoro77@gmail.com) >> >>
+endobj
+8 0 obj
+<< /Type /Annot /Subtype /Link /Border [0 0 0] /Rect [34.00 762.89 184.07 774.49] /A << /Type /Action /S /URI /URI (https://www.linkedin.com/in/wilson-gorosthides-neto) >> >>
+endobj
+9 0 obj
+<< /Type /Annot /Subtype /Link /Border [0 0 0] /Rect [195.87 762.89 312.49 774.49] /A << /Type /Action /S /URI /URI (https://github.com/WilsonGorosthides) >> >>
+endobj
+10 0 obj
+<< /Type /Annot /Subtype /Link /Border [0 0 0] /Rect [344.59 661.59 497.17 673.09] /A << /Type /Action /S /URI /URI (https://github.com/WilsonGorosthides/cripto-api) >> >>
+endobj
+11 0 obj
+<< /Type /Annot /Subtype /Link /Border [0 0 0] /Rect [304.57 538.69 471.79 550.19] /A << /Type /Action /S /URI /URI (https://github.com/WilsonGorosthides/sgc_msclean) >> >>
+endobj
+12 0 obj
+<< /Type /Annot /Subtype /Link /Border [0 0 0] /Rect [254.17 456.59 424.70 468.09] /A << /Type /Action /S /URI /URI (https://github.com/WilsonGorosthides/cripto-pipeline) >> >>
+endobj
+xref
+0 13
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000312 00000 n 
+0000000409 00000 n 
+0000000511 00000 n 
+0000011294 00000 n 
+0000011461 00000 n 
+0000011651 00000 n 
+0000011827 00000 n 
+0000012015 00000 n 
+0000012204 00000 n 
+trailer
+<< /Size 13 /Root 1 0 R >>
+startxref
+12397
+%%EOF
