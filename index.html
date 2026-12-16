@@ -935,24 +935,127 @@
     .lang-line strong { color: var(--text); }
 
     /* Contact & Footer */
-    .contact-wrap {
-      display: flex;
-      justify-content: space-between;
+    .contact-panel {
+      position: relative;
+      overflow: hidden;
+      background: var(--surface);
+      border: 1px solid var(--hairline);
+      padding: 36px;
+      display: grid;
+      grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
+      gap: 40px;
       align-items: center;
-      gap: 24px;
-      flex-wrap: wrap;
+    }
+
+    .contact-panel::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, var(--amber), var(--cyan) 55%, transparent);
+    }
+
+    .contact-panel:hover .corner-orb {
+      transform: scale(1.45);
+    }
+
+    .contact-copy {
+      position: relative;
     }
 
     .contact-copy h3 {
-      margin: 0 0 8px;
-      font-size: 1.32rem;
+      margin: 0 0 14px;
+      font-size: clamp(1.38rem, 2.6vw, 1.82rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.22;
       color: var(--text);
     }
 
     .contact-copy p {
-      margin: 0;
+      margin: 0 0 24px;
       color: var(--text-secondary);
-      max-width: 560px;
+      font-size: 0.96rem;
+      max-width: 52ch;
+    }
+
+    .contact-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .copy-email-btn {
+      display: inline-flex;
+      align-items: center;
+      padding: 11px 16px;
+      font-family: var(--mono);
+      font-size: 0.78rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      background: transparent;
+      border: 1px solid var(--hairline-strong);
+      color: var(--text-secondary);
+      cursor: pointer;
+      transition: border-color 0.2s ease, color 0.2s ease, background 0.2s ease;
+    }
+
+    .copy-email-btn:hover {
+      border-color: var(--amber);
+      color: var(--text);
+      background: var(--amber-soft);
+    }
+
+    .contact-channels {
+      position: relative;
+      border-top: 1px solid var(--hairline);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .channel-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding: 14px 4px;
+      border-bottom: 1px solid var(--hairline);
+      text-decoration: none;
+      transition: background 0.2s ease, padding-left 0.2s ease;
+    }
+
+    a.channel-row:hover {
+      background: var(--amber-soft);
+      padding-left: 10px;
+    }
+
+    .channel-label {
+      font-family: var(--mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--amber);
+      display: block;
+    }
+
+    .channel-value {
+      font-size: 0.92rem;
+      color: var(--text);
+    }
+
+    .channel-arrow {
+      font-family: var(--mono);
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      transition: transform 0.2s ease, color 0.2s ease;
+    }
+
+    a.channel-row:hover .channel-arrow {
+      color: var(--amber-bright);
+      transform: translate(2px, -2px);
     }
 
     footer {
@@ -980,9 +1083,11 @@
       .about-grid,
       .featured-grid,
       .sub-projects,
-      .skills-table {
+      .skills-table,
+      .contact-panel {
         grid-template-columns: minmax(0, 1fr);
       }
+      .contact-panel { gap: 28px; padding: 24px; }
       .orbital-stage { align-items: flex-start; }
       .orbital-btn { width: 150px; height: 150px; }
     }
@@ -1378,16 +1483,45 @@
         <span class="section-note">Campo Grande/MS · Remoto</span>
       </div>
 
-      <div class="contact-wrap">
+      <div class="contact-panel">
+        <span class="corner-orb" aria-hidden="true"></span>
         <div class="contact-copy">
           <h3>Quer tirar um projeto do papel — ou conversar sobre uma oportunidade?</h3>
           <p>Gerar código hoje é fácil; o que sustenta um sistema é engenharia: requisitos claros, arquitetura bem decidida, testes automatizados e segurança desde o começo. Vamos conversar.</p>
+          <div class="contact-cta-row">
+            <a class="btn btn-primary" href="mailto:netogoro77@gmail.com">netogoro77@gmail.com</a>
+            <button id="copyEmailBtn" class="copy-email-btn" type="button">Copiar e-mail</button>
+          </div>
         </div>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="mailto:netogoro77@gmail.com">netogoro77@gmail.com</a>
-          <a class="btn" href="https://www.linkedin.com/in/wilson-gorosthides-neto" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          <a class="btn" href="https://github.com/WilsonGorosthides" target="_blank" rel="noopener noreferrer">GitHub</a>
-          <a class="btn" href="curriculo.pdf" download>Currículo PDF</a>
+
+        <div class="contact-channels">
+          <a class="channel-row" href="https://www.linkedin.com/in/wilson-gorosthides-neto" target="_blank" rel="noopener noreferrer">
+            <div>
+              <span class="channel-label">LinkedIn</span>
+              <span class="channel-value">/in/wilson-gorosthides-neto</span>
+            </div>
+            <span class="channel-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="channel-row" href="https://github.com/WilsonGorosthides" target="_blank" rel="noopener noreferrer">
+            <div>
+              <span class="channel-label">GitHub</span>
+              <span class="channel-value">/WilsonGorosthides</span>
+            </div>
+            <span class="channel-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="channel-row" href="curriculo.pdf" download>
+            <div>
+              <span class="channel-label">Currículo</span>
+              <span class="channel-value">Baixar versão em PDF</span>
+            </div>
+            <span class="channel-arrow" aria-hidden="true">↓</span>
+          </a>
+          <div class="channel-row">
+            <div>
+              <span class="channel-label">Disponibilidade</span>
+              <span class="channel-value">Campo Grande/MS · Remoto</span>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -1517,7 +1651,7 @@
         });
       });
 
-      // 5. Copy Docker Compose commands
+      // 5. Copy Docker Compose commands & email
       var copyBtn = document.getElementById('copyCmd');
       if (copyBtn) {
         copyBtn.addEventListener('click', function () {
@@ -1526,6 +1660,17 @@
             navigator.clipboard.writeText(text).then(function () {
               copyBtn.textContent = 'Copiado';
               setTimeout(function () { copyBtn.textContent = 'Copiar'; }, 1800);
+            });
+          }
+        });
+      }
+      var copyEmailBtn = document.getElementById('copyEmailBtn');
+      if (copyEmailBtn) {
+        copyEmailBtn.addEventListener('click', function () {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText('netogoro77@gmail.com').then(function () {
+              copyEmailBtn.textContent = 'E-mail copiado';
+              setTimeout(function () { copyEmailBtn.textContent = 'Copiar e-mail'; }, 1800);
             });
           }
         });
